@@ -1,0 +1,9 @@
+spring:
+  kafka:
+    bootstrap-servers: kafka-0.kafka.kafka-app.svc.cluster.local:9092,kafka-1.kafka.kafka-app.svc.cluster.local:9092,kafka-2.kafka.kafka-app.svc.cluster.local:9092
+    
+    # Topic Configuration
+    admin:
+      properties:
+        bootstrap.servers: kafka-0.kafka.kafka-app.svc.cluster.local:9092,kafka-1.kafka.kafka-app.svc.cluster.local:9092,kafka-2.kafka.kafka-app.svc.cluster.local:9092
+
