@@ -96,7 +96,7 @@ spec:
                 fieldRef:
                   fieldPath: metadata.name
             - name: KAFKA_ZOOKEEPER_CONNECT
-              value: "zookeeper-client.kafka-cluster.svc.cluster.local:2181"
+              value: "zookeeper.kafka-app.svc.cluster.local:2181"
             - name: KAFKA_ADVERTISED_LISTENERS
               value: "PLAINTEXT://$(POD_NAME).kafka.kafka-app.svc.cluster.local:9092"
             - name: KAFKA_LISTENERS
